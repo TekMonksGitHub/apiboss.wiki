@@ -1,4 +1,6 @@
-Welcome to the APIBoss wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/APIBOSS_logo.png">
+</p>
 
 API Boss
 ==========
