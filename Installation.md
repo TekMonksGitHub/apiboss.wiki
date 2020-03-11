@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/APIBOSS_logo.png">
+</p>
+
 System Requirements
 ===================
 Minimum recommended system requirements based on medium load - 8 GB RAM, 2 Cores, 5 GB disk space assuming weekly log rotation.
