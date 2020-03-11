@@ -1,0 +1,13 @@
+Basic Installation
+===================
+**Step 1** Download and install the node.js runtime from https://nodejs.org/en/download/. LTS version is recommended. Make sure node is properly installed by issuing this command from a command window `node -v`. The output should show node version.
+
+**Step 2** Install the GIT client for your OS and ensure it is on the path for cmd.exe (Windows) or bash (Linux). Make sure GIT is installed properly by issuing this command from a command window `git --version`. The output should show GIT version.
+
+**Step 3** Download the Monkshu app installer from this link and place it in the directory you'd like to install to.
+
+**Step 4** Run this command to install `./installApp.sh apiboss` (Linux) or `installApp.bat apiboss` (Windows).
+
+**Step 5** Start the server using either `./apiboss.sh` or `apiboss.bat` depending on the OS.
+
+**Step 6** Optionally, for a horizontal cluster, you can modify these files `<apiboss>/backend/server/conf/cluster.json` and `<apiboss>/frontend/server/conf/cluster.json` to adjust the number of workers.
